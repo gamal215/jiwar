@@ -1,0 +1,15 @@
+{
+  "name": "jiwar",
+  "version": "1.0.0",
+  "description": "جوار — a tiny neighbour-rule tile resolver: paint base tiles, rules decide what each cell becomes.",
+  "type": "module",
+  "main": "src/jiwar.js",
+  "exports": "./src/jiwar.js",
+  "files": ["src/jiwar.js"],
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": ["tiles", "procedural", "map", "generation", "game", "arabic", "جوار"],
+  "author": "جمال أيمن",
+  "license": "MIT"
+}
